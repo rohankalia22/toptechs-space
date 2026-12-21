@@ -80,6 +80,10 @@ The `scripts/` folder holds the publishing toolkit. Run the scripts with `npx ts
 
 The site is built for Vercel (`vercel.json` pins the Mumbai region), but any Node host that runs `next start` will work. Set the same environment variables on the host.
 
+## Contributing
+
+Issues and pull requests are welcome, especially new browser tests for Device Lab (`src/components/tools/`). Keep new pages fast: Server Components by default, sized images and no layout shift.
+
 ## License
 
 [MIT](LICENSE). The code is free to use. The TopTechs name, logo, articles and images are not covered by the license.
